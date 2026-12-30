@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"Brave Tab Messenger","version":"0.1.0","description":"Send a tab and note through encrypted Brave bookmark sync.","permissions":["bookmarks","storage","tabs","contextMenus","notifications","alarms"],"background":{"service_worker":"background.js"},"action":{"default_popup":"popup.html"},"options_page":"options.html"}

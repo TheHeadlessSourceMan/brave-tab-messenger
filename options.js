@@ -1,0 +1,1 @@
+(async()=>{let s=await chrome.runtime.sendMessage({type:'state'});document.getElementById('name').value=s.me.name})();document.getElementById('save').onclick=async()=>{let r=await chrome.runtime.sendMessage({type:'rename',name:document.getElementById('name').value});document.getElementById('status').textContent=r.error||'Saved. Other devices will discover this name after sync.'};
