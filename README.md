@@ -2,7 +2,7 @@
 
 Send an HTTP(S) tab **with a short explanatory note** between Brave browsers using the **existing Brave Sync bookmark channel**, without Pushbullet, a new account, or your own server.
 
-**CAUTION: This is vibe-coded and untested!!!!**
+👉👉 **CAUTION: This is vibe-coded and untested!!!!** 👈👈
 
 ## Features and benefits
 - Right-click a page > **Send tab with note**, or open the extension popup.
